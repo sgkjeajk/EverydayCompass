@@ -108,6 +108,34 @@
   ],
   "world": [
     {
+      "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496",
+      "summary": "The reinstatement of Jensen Huang, just 11 days after he resigned over multiple affairs - including one with a suspected Chinese spy - has intensified demands for answers and tougher export controls on powerful AI chips.",
+      "source": "CNA",
+      "published": "Sun, 29 Nov 2026 14:42:07 +0800"
+    },
+    {
+      "title": "US musician and Beach Boys co-founder Mike Love dies aged 85",
+      "url": "https://www.channelnewsasia.com/world/us-musician-and-beach-boys-co-founder-mike-love-dies-aged-85-6590476",
+      "summary": "Love, known for his baritone vocals and stage presence, co-founded the Beach Boys in 1961.",
+      "source": "CNA",
+      "published": "Sun, 29 Nov 2026 14:01:00 +0800"
+    },
+    {
+      "title": "Philippines challenges Chinese vessel over 'illegal' survey off northern province",
+      "url": "https://www.channelnewsasia.com/east-asia/philippines-challenges-chinese-vessel-over-illegal-survey-northern-province-6590451",
+      "summary": "",
+      "source": "CNA",
+      "published": "Sun, 29 Nov 2026 13:42:39 +0800"
+    },
+    {
+      "title": "'Epidemic': UK victims drugged, raped by husbands and strangers urge reforms",
+      "url": "https://www.channelnewsasia.com/world/uk-victims-drugged-raped-husbands-strangers-epidemic-6590426",
+      "summary": "UK survivors are urging government action against men conspiring online to drug and sexually abuse women, as similar cases emerge in courts.",
+      "source": "CNA",
+      "published": "Sun, 29 Nov 2026 13:00:00 +0800"
+    },
+    {
       "title": "Spain heads to polls with far right in sight of power",
       "url": "https://www.channelnewsasia.com/world/spain-election-far-right-pedro-sanchez-6590151",
       "summary": "",
@@ -183,36 +211,8 @@
       "summary": "Ukraine also reported hundreds of Russian drones fired at several regions, with one person killed and five injured.",
       "source": "CNA",
       "published": "Sat, 28 Nov 2026 15:41:00 +0800"
-    },
-    {
-      "title": "Commentary: Nvidia’s ‘great man theory’ is flawed",
-      "url": "https://www.channelnewsasia.com/commentary/nvidia-reinstate-jensen-huang-ceo-great-man-theory-flawed-6587156",
-      "summary": "Some Big Tech companies have made a striking success of switching from founder mode to manager mode, says John Thornhill from the Financial Times.",
-      "source": "CNA",
-      "published": "Sat, 28 Nov 2026 06:00:00 +0800"
-    },
-    {
-      "title": "British police link substance release at Don Toliver's recent Manchester concert to robbery attempts",
-      "url": "https://www.channelnewsasia.com/world/don-toliver-concert-substance-police-manchester-robbery-6588591",
-      "summary": "Eighty-nine people suffered eye and breathing irritation, with one hospitalised, as police seek more than 100 concertgoers to help with the investigation.",
-      "source": "CNA",
-      "published": "Sat, 28 Nov 2026 05:42:53 +0800"
-    },
-    {
-      "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
-      "url": "https://www.channelnewsasia.com/world/us-disable-ship-iran-blockade-hormuz-6588546",
-      "summary": "The US said the ship’s crew was unharmed, while Iran insisted its ports remained active and vowed to resist the blockade.",
-      "source": "CNA",
-      "published": "Sat, 28 Nov 2026 04:55:17 +0800"
-    },
-    {
-      "title": "Parts of the US clean up, power outages being restored after Thanksgiving storm soaks East Coast",
-      "url": "https://www.channelnewsasia.com/world/thanksgiving-us-east-coast-weather-power-outage-6588506",
-      "summary": "About 480,000 homes and businesses remained without power on Friday (Nov 27), down from 900,000 on Thursday.",
-      "source": "CNA",
-      "published": "Sat, 28 Nov 2026 03:39:57 +0800"
     }
   ],
-  "generated_at": "2026-11-29T10:34:43+08:00",
+  "generated_at": "2026-11-29T15:58:43+08:00",
   "test_mode": false
 }
