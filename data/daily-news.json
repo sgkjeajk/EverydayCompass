@@ -1,6 +1,13 @@
 {
   "singapore": [
     {
+      "title": "Ex-EDB manager admits to retaining government documents for new job in breach of Official Secrets Act",
+      "url": "https://www.channelnewsasia.com/singapore/ex-edb-manager-official-secrets-act-6616646",
+      "summary": "Joshua Gei Ming An emailed 64 government documents, including meeting notes, slide decks, strategy and briefing papers to his personal email accounts in the final days of his employment at the Economic Development Board.",
+      "source": "CNA",
+      "published": "Mon, 07 Dec 2026 19:40:00 +0800"
+    },
+    {
       "title": "Fine for man who molested woman at F1 2025 concert, said he wanted to take her home",
       "url": "https://www.channelnewsasia.com/singapore/man-fined-molest-woman-f1-2025-concert-6612141",
       "summary": "Matthew James Fountain, 45, voluntarily paid the woman, whom he did not know, S$10,000 in compensation.",
@@ -57,7 +64,7 @@
       "published": "Mon, 07 Dec 2026 10:57:46 +0800"
     },
     {
-      "title": "CNA Now: Off-peak cars will no longer need red licence plates from Jan 1, plus other news as it happens",
+      "title": "CNA Now: Off-peak cars will no longer need red licence plates from Jan 1, plus other news as it happened",
       "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-7-live-blog-peak-cars-6608336",
       "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
       "source": "CNA",
@@ -68,7 +75,7 @@
       "url": "https://www.channelnewsasia.com/lifestyle/women/women-return-school-part-time-polytechnic-diploma-6574211",
       "summary": "Two sisters and a fellow student formed a friendship while pursuing a part-time polytechnic diploma. With two other women, they started The Incredible Mommies study group, helping one another overcome self-doubt and gain confidence.",
       "source": "CNA",
-      "published": "Mon, 07 Dec 2026 07:20:12 +0800"
+      "published": "Mon, 07 Dec 2026 07:20:00 +0800"
     },
     {
       "title": "The changing face of private members’ clubs in Singapore",
@@ -97,16 +104,16 @@
       "summary": "The BYD Singapore International Marathon concluded on Sunday (Dec 6) amid criticism from participants over long queues to collect race packs.",
       "source": "CNA",
       "published": "Sun, 06 Dec 2026 21:49:00 +0800"
-    },
-    {
-      "title": "Singapore, Oman to upgrade diplomatic ties with resident ambassadors in both countries",
-      "url": "https://www.channelnewsasia.com/singapore/singapore-oman-upgrade-diplomatic-ties-resident-ambassadors-president-tharman-6607761",
-      "summary": "President Tharman Shanmugaratnam announced the move on Sunday (Dec 6) during a state visit to Oman.",
-      "source": "CNA",
-      "published": "Sun, 06 Dec 2026 20:32:00 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Killing of Chinese chef sparks anger in New York and Beijing",
+      "url": "https://www.channelnewsasia.com/world/liang-jiecai-chinese-chef-killing-new-york-beijing-6617936",
+      "summary": "Thousands of people have marched in New York demanding that Liang Jiecai's attackers be punished, while China's foreign ministry has urged the US to prevent \"discriminatory\" acts.",
+      "source": "CNA",
+      "published": "Mon, 07 Dec 2026 21:55:23 +0800"
+    },
     {
       "title": "China urges US to prevent 'discriminatory' attacks after immigrant chef killed",
       "url": "https://www.channelnewsasia.com/world/china-us-discriminator-attacks-immigrant-chef-jacky-liang-killed-6612736",
@@ -204,15 +211,8 @@
       "summary": "CIA Director John Ratcliffe said that the Kremlin is poised to fight through the winter while Ukraine holds its ground.",
       "source": "CNA",
       "published": "Sun, 06 Dec 2026 10:27:00 +0800"
-    },
-    {
-      "title": "Commentary: The health metrics I track on my wearables - and the ones I treat cautiously",
-      "url": "https://www.channelnewsasia.com/commentary/health-tracker-sleep-wearable-what-important-6604726",
-      "summary": "The greatest value of health trackers is not in diagnosing illness or reducing your personal health to a single metric, says this health researcher.",
-      "source": "CNA",
-      "published": "Sun, 06 Dec 2026 06:00:00 +0800"
     }
   ],
-  "generated_at": "2026-12-07T16:59:54+08:00",
+  "generated_at": "2026-12-08T00:22:21+08:00",
   "test_mode": false
 }
