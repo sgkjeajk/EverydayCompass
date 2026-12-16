@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:01:13+08:00",
+  "updated_at": "2026-12-16T17:14:02+08:00",
   "events": [
     {
       "title": "\"A-Z: The State of Youth\" Roving Exhibition | Our Living Library Collective",
@@ -590,9 +590,10 @@
       "adult": "Check official information",
       "senior": "Check official information",
       "child": "Check official information",
-      "status": "Ongoing",
-      "statusClass": "",
+      "status": "Ending Soon",
+      "statusClass": "ending",
       "tags": [
+        "ending",
         "ongoing"
       ],
       "date_added": null
@@ -671,6 +672,32 @@
       "status": "Ongoing",
       "statusClass": "",
       "date_added": "2026-10-25"
+    },
+    {
+      "title": "From Paper to Procreate @ Woodlands Library | MakeIT",
+      "overview": "About the Event Always doodled in your notebook? Ever wondered what your sketches would look like as a fully realised digital character? In this beginner-friendly workshop,...",
+      "period": "2026-12-16 to 2026-12-16",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "time": "5:30pm – 8:00pm",
+      "venue": "Woodlands Library - MakeIT (Level 3)",
+      "adult": "Check official information",
+      "category": "Event / Programme",
+      "link": "https://nlb.libcal.com/event/5980029",
+      "tags": [
+        "ending",
+        "ongoing"
+      ],
+      "source_key": "nlb_calendar",
+      "source": "NLB GoLibrary — All Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "date_added": "2026-12-12"
     },
     {
       "title": "Funtastical World of Fungi",
@@ -913,30 +940,6 @@
       "date_added": "2026-11-26"
     },
     {
-      "title": "Kebaya & Kimono: Threads…",
-      "category": "Event / Exhibition",
-      "overview": "Dec 14, 2026 - Dec 15, 2026 Singapore Chinese Cultural Centre Auditorium, Level 9 Kebaya & Kimono: Threads… Woven from two cultures, joined by 60 years of friendship. Discover the beauty of the… Other Free",
-      "period": "Dec 14, 2026 - Dec 15, 2026",
-      "time": "Check official information",
-      "venue": "Singapore Chinese Cultural Centre",
-      "link": "https://singaporeccc.org.sg/events/kebaya-kimono-threads-of-heritage-bridges-of-friendship/",
-      "source_key": "sccc",
-      "source": "Singapore Chinese Cultural Centre",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Ending Soon",
-      "statusClass": "ending",
-      "tags": [
-        "ending",
-        "ongoing"
-      ],
-      "date_added": "2026-12-01"
-    },
-    {
       "title": "Lai Foong Moi: Crossings",
       "category": "Exhibition · Art & Singapore",
       "overview": "See 1960s Singapore and Malaya through the paintings of Lai Foong Moi, with portraits, landscapes and everyday scenes exploring identity, social change and belonging.",
@@ -985,6 +988,32 @@
         "ongoing"
       ],
       "date_added": null
+    },
+    {
+      "title": "LCS Toastmaster Dec: The ties that hold us together",
+      "overview": "As the year draws to a close, we reflect on the people, communities and moments that we hold dear. Together, let us explore friendship, care, laughter, support and the quiet...",
+      "period": "2026-12-16 to 2026-12-16",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "time": "6:45pm – 8:30pm",
+      "venue": "Toa Payoh Library - Programme Zone (Level 3)",
+      "adult": "Check official information",
+      "category": "Event / Programme",
+      "link": "https://nlb.libcal.com/event/5980404",
+      "tags": [
+        "ending",
+        "ongoing"
+      ],
+      "source_key": "nlb_calendar",
+      "source": "NLB GoLibrary — All Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "date_added": "2026-12-12"
     },
     {
       "title": "Light Forms",
@@ -1248,7 +1277,7 @@
     {
       "title": "Singapore History Gallery",
       "category": "Event / Exhibition",
-      "overview": "Exhibitions Singapore History Gallery Permanent L2 Enter through Singapore Odyssea Discover over 700 years of Singapore’s history through the artefacts and stories of those who lived it. View details Add to itinerary",
+      "overview": "Exhibitions Singapore History Gallery Permanent L2 Enter through Singapore Odyssea View details Add to itinerary",
       "period": "Permanent",
       "time": "Check official information",
       "venue": "National Museum of Singapore",
@@ -1271,7 +1300,7 @@
     {
       "title": "Singapore Odyssea: A Journey Through Time",
       "category": "Event / Exhibition",
-      "overview": "Exhibitions Singapore Odyssea: A Journey Through Time Permanent L2 A multi-sensorial time travel experience at the Shaw Foundation Glass Rotunda. View details Add to itinerary",
+      "overview": "Exhibitions Singapore Odyssea: A Journey Through Time Permanent L2 View details Add to itinerary",
       "period": "Permanent",
       "time": "Check official information",
       "venue": "National Museum of Singapore",
@@ -1462,6 +1491,31 @@
       "status": "Ongoing",
       "statusClass": "",
       "date_added": "2026-12-06"
+    },
+    {
+      "title": "Street Scenes 2026",
+      "overview": "Street Scenes 2026 is here and we're very proud to be producing this series of busking pop-ups around heartlands and malls throughout Singapore! Taking place on 11, 12, 18 & 19 Dec, we're showcasing a plethora of acts from musicians and magicians to circus acts and live drawing artists, at 6 venues islandwide! From 6.30-9.30pm, these acts will be showcasing the depth of talent and passion we have in our very own busking scene, right here in Singapore! Live at 6 locations islandwide: Junction 8, Khatib Plaza, Bedok Mall, Chinatown Point, Hillion Mall, and Sengkang Grand Mall",
+      "period": "11 Dec 2026 - 19 Dec 2026",
+      "category": "Event / Exhibition",
+      "link": "https://www.catch.sg/Event/Street-Scenes-2026-20261216020156",
+      "source_key": "catch_sg",
+      "source": "Catch.sg — Free Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "time": "Check official information",
+      "venue": "Catch.sg — Free Events",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "free",
+        "ongoing"
+      ],
+      "date_added": "2026-12-16"
     },
     {
       "title": "TGIF Music Station 2026",
@@ -1684,6 +1738,33 @@
       "date_added": "2026-12-14"
     },
     {
+      "title": "YANG CLUB PRESENTS: BTS PRE-CONCERT PARTY",
+      "overview": "Wednesday, (16/12) ft. BELLE, JVEN, KASHO & POW",
+      "period": "2026-12-16 to 2026-12-17",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-17",
+      "time": "10:30pm – 3:00am",
+      "venue": "YANG Club Singapore",
+      "adult": "Free",
+      "category": "Event / Programme",
+      "link": "https://allevents.in/singapore/yang-club-presents-bts-pre-concert-party/100002006228920708",
+      "tags": [
+        "ending",
+        "free",
+        "ongoing"
+      ],
+      "source_key": "allevents",
+      "source": "AllEvents Singapore — Free Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "date_added": "2026-12-15"
+    },
+    {
       "title": "Yuja Wang Piano Recital",
       "category": "Event",
       "overview": "“...the undisputed reigning rock star of classical music”. — Chicago Classical Review",
@@ -1730,6 +1811,32 @@
       "date_added": null
     },
     {
+      "title": "2027 World University Expo@Suntec (Fri, 15 Jan & Sat, 16 Jan)",
+      "overview": "Study Abroad in UK, Australia or NZ? Furthering your studies has never been easier! Meet 60+ Popular UK & Australia Unis & Sch @SUNTEC",
+      "period": "2027-01-15 to 2027-01-16",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-16",
+      "time": "2:30pm – 6:30pm",
+      "venue": "Suntec Singapore Convention & Exhibition Centre",
+      "adult": "Free",
+      "category": "Event / Programme",
+      "link": "https://allevents.in/singapore/2027-world-university-expo-suntec-fri-15-jan-and-sat-16-jan/100002005851251088",
+      "tags": [
+        "free",
+        "upcoming"
+      ],
+      "source_key": "allevents",
+      "source": "AllEvents Singapore — Free Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "date_added": "2026-12-16"
+    },
+    {
       "title": "3D Starter Session @ Punggol Library | MakeIT",
       "overview": "About the Event Curious about 3D Printing but not sure where to start? Please join us for this introductory 3D Printing session that will prepare you to use our 3D Printers at...",
       "period": "2026-12-18 to 2026-12-18",
@@ -1753,6 +1860,56 @@
       "status": "Upcoming",
       "statusClass": "upcoming",
       "date_added": "2026-12-13"
+    },
+    {
+      "title": "3D Starter Session @ Tampines Library | MakeIT",
+      "overview": "About the Event Curious about 3D Printing but not sure where to start? Please join us for this introductory 3D Printing session that will prepare you to use our 3D Printers at...",
+      "period": "2026-12-19 to 2026-12-19",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time": "12:00pm – 2:30pm",
+      "venue": "Tampines Library - MakeIT (Level 4)",
+      "adult": "Check official information",
+      "category": "Event / Programme",
+      "link": "https://nlb.libcal.com/event/5980031",
+      "tags": [
+        "upcoming"
+      ],
+      "source_key": "nlb_calendar",
+      "source": "NLB GoLibrary — All Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "date_added": "2026-12-16"
+    },
+    {
+      "title": "[A S.U.R.E. Mystery: Mission 2] Roving Pop Up @ Lee Kong Chian Reference Library Level 9",
+      "overview": "About the Event Put on your detective caps and get ready to solve a mystery! 🔎 Join us at 'A S.U.R.E. Mystery: Mission 2' roving pop-up at Lee Kong Chian Reference Library...",
+      "period": "2026-12-19 to 2026-12-19",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time": "12:00pm – 4:00pm",
+      "venue": "National Library Building",
+      "adult": "Check official information",
+      "category": "Event / Programme",
+      "link": "https://nlb.libcal.com/event/5980179",
+      "tags": [
+        "upcoming"
+      ],
+      "source_key": "nlb_calendar",
+      "source": "NLB GoLibrary — All Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "date_added": "2026-12-16"
     },
     {
       "title": "[Reading Comes Alive!] The Monkey and the Turtle: A Filipino Folktale Storytelling",
@@ -1901,6 +2058,32 @@
         "upcoming"
       ],
       "date_added": "2026-12-15"
+    },
+    {
+      "title": "Chinese Zodiac and Fengshui Workshop 2027 (Mandarin)",
+      "overview": "Trusted since 1984. Three Masters. Your 2027. Discover zodiac forecasts and practical fengshui tips at our interactive workshop.",
+      "period": "2027-01-09 to 2027-01-09",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "1:00pm – 5:00pm",
+      "venue": "Marina Bay Sands Expo & Convention",
+      "adult": "Free",
+      "category": "Event / Programme",
+      "link": "https://allevents.in/singapore/chinese-zodiac-and-fengshui-workshop-2027-mandarin/100002003046512038",
+      "tags": [
+        "free",
+        "upcoming"
+      ],
+      "source_key": "allevents",
+      "source": "AllEvents Singapore — Free Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "date_added": "2026-12-16"
     },
     {
       "title": "Christmas Day Concert @ Esplanade & Meet Friends",
@@ -2151,31 +2334,6 @@
       "date_added": "2026-12-14"
     },
     {
-      "title": "From Paper to Procreate @ Woodlands Library | MakeIT",
-      "overview": "About the Event Always doodled in your notebook? Ever wondered what your sketches would look like as a fully realised digital character? In this beginner-friendly workshop,...",
-      "period": "2026-12-16 to 2026-12-16",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "time": "5:30pm – 8:00pm",
-      "venue": "Woodlands Library - MakeIT (Level 3)",
-      "adult": "Check official information",
-      "category": "Event / Programme",
-      "link": "https://nlb.libcal.com/event/5980029",
-      "tags": [
-        "upcoming"
-      ],
-      "source_key": "nlb_calendar",
-      "source": "NLB GoLibrary — All Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "date_added": "2026-12-12"
-    },
-    {
       "title": "Get Crafty! – Poinsettia Metal Embossing by When Stars Align",
       "period": "26 Dec - 27 Dec 2027",
       "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-poinsettia-metal-embossing-by-when-stars-align.html",
@@ -2245,31 +2403,6 @@
         "upcoming"
       ],
       "date_added": "2026-12-14"
-    },
-    {
-      "title": "Happy-Go-Healthy",
-      "overview": "About the Event Stay Active, Stay Connected with Happy-Go-Healthy! Join a friendly and welcoming group designed to help older adults stay active, healthy, and engaged. Whether...",
-      "period": "2026-12-16 to 2026-12-16",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "time": "3:00pm – 4:00pm",
-      "venue": "Geylang East Library - Merpati Hall (Level 3)",
-      "adult": "Check official information",
-      "category": "Event / Programme",
-      "link": "https://nlb.libcal.com/event/5980400",
-      "tags": [
-        "upcoming"
-      ],
-      "source_key": "nlb_calendar",
-      "source": "NLB GoLibrary — All Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "date_added": "2026-12-12"
     },
     {
       "title": "HiEnd Asia 2026: Free Hi-Fi Audio & Art Exhibition at Suntec",
@@ -2373,31 +2506,6 @@
       "date_added": "2026-12-13"
     },
     {
-      "title": "LCS Toastmaster Dec: The ties that hold us together",
-      "overview": "As the year draws to a close, we reflect on the people, communities and moments that we hold dear. Together, let us explore friendship, care, laughter, support and the quiet...",
-      "period": "2026-12-16 to 2026-12-16",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "time": "6:45pm – 8:30pm",
-      "venue": "Toa Payoh Library - Programme Zone (Level 3)",
-      "adult": "Check official information",
-      "category": "Event / Programme",
-      "link": "https://nlb.libcal.com/event/5980404",
-      "tags": [
-        "upcoming"
-      ],
-      "source_key": "nlb_calendar",
-      "source": "NLB GoLibrary — All Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "date_added": "2026-12-12"
-    },
-    {
       "title": "Les Liaisons Dangereuses ​(Screening)",
       "category": "Event",
       "overview": "★★★★ ‘Lesley Manville is characteristically brilliant. ’ – Independent",
@@ -2445,31 +2553,6 @@
       "status": "Upcoming",
       "statusClass": "upcoming",
       "date_added": "2026-12-15"
-    },
-    {
-      "title": "Library Learning Journey",
-      "overview": "About the Programme Want to get the most out of the NLB Mobile App? This learning journey is for you! Join us as we walk you through how to set up the app, borrow books digitally,...",
-      "period": "2026-12-16 to 2026-12-16",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "time": "2:30pm – 4:00pm",
-      "venue": "Sengkang Library - Programme Zone (Level 4)",
-      "adult": "Check official information",
-      "category": "Event / Programme",
-      "link": "https://nlb.libcal.com/event/5981212",
-      "tags": [
-        "upcoming"
-      ],
-      "source_key": "nlb_calendar",
-      "source": "NLB GoLibrary — All Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "date_added": "2026-12-06"
     },
     {
       "title": "Library Learning Journey",
@@ -2670,6 +2753,57 @@
       "date_added": "2026-12-14"
     },
     {
+      "title": "MOLLY Weekend Outreach @ York Hill",
+      "overview": "About the Event MOLLY the Mobile Library is coming to your neighbourhood! Come onboard MOLLY and enjoy the library experience closer to home. Browse and borrow books for all ages...",
+      "period": "2026-12-19 to 2026-12-19",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time": "1:30pm – 4:30pm",
+      "venue": "Others",
+      "adult": "Check official information",
+      "category": "Event / Programme",
+      "link": "https://nlb.libcal.com/event/5978409",
+      "tags": [
+        "upcoming"
+      ],
+      "source_key": "nlb_calendar",
+      "source": "NLB GoLibrary — All Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "date_added": "2026-12-16"
+    },
+    {
+      "title": "Movie Screening: Woman who Sold her Shadow",
+      "overview": "Join us in person for a complimentary screening of *Woman Who Sold Her Shadow*—come enjoy the movie with us!",
+      "period": "2026-12-19 to 2026-12-19",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time": "2:00pm – 4:00pm",
+      "venue": "Suntec Singapore Convention & Exhibition Centre, Level 3, Room 327",
+      "adult": "Free",
+      "category": "Event / Programme",
+      "link": "https://allevents.in/singapore/movie-screening-woman-who-sold-her-shadow/100002006613464890",
+      "tags": [
+        "free",
+        "upcoming"
+      ],
+      "source_key": "allevents",
+      "source": "AllEvents Singapore — Free Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "date_added": "2026-12-16"
+    },
+    {
       "title": "Mrs. Warren's Profession (Screening)",
       "category": "Event",
       "overview": "★★★★★ ‘Dominic Cooke’s streamlined adaptation’ – Broadway World",
@@ -2767,6 +2901,31 @@
       "status": "Upcoming",
       "statusClass": "upcoming",
       "date_added": "2026-12-11"
+    },
+    {
+      "title": "Near & Dear: Songs for the People We Love",
+      "category": "Event",
+      "overview": "Three days before Christmas, Novabelle invites you to slow down and come together with the people who matter most. Joined by Tony on piano and Greg on guitar, she sings stripped-back versions of songs about showing up, holding on and staying close, from Alicia Keys and Celine Dion to Michael Jackson and Louis Armstrong, with Christmas favourites to sing along to. Bring your near and dear, or come and find them here.",
+      "period": "31 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/near-and-dear-songs-for-the-people-we-love",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-16"
     },
     {
       "title": "Old Souls",
@@ -3090,31 +3249,6 @@
         "upcoming"
       ],
       "date_added": "2026-12-13"
-    },
-    {
-      "title": "Singapore Classical Guitar Community",
-      "category": "Event",
-      "overview": "Join the Singapore Classical Guitar Community for an evening celebrating the versatility of the guitar. Enjoy a programme of timeless classics, familiar melodies and festive favourites, performed in solo, duo and trio arrangements.",
-      "period": "31 Dec 2026",
-      "time": "6:45 pm, 7:45 pm",
-      "venue": "Esplanade Concourse",
-      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/singapore-classical-guitar-community",
-      "source_key": "esplanade",
-      "source": "Esplanade",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "5mins",
-      "adult": "Free",
-      "senior": "Free",
-      "child": "Free",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "free",
-        "ongoing",
-        "upcoming"
-      ],
-      "date_added": "2026-12-03"
     },
     {
       "title": "Singles Meet and Mingle @ Christmas Wonderland (Garden by the Bay)",
@@ -3634,31 +3768,6 @@
       "date_added": "2026-11-26"
     },
     {
-      "title": "Unplugged | Bedok Library",
-      "overview": "About the Event Want to take a break and unwind over some table-top games? During Unplugged, set aside your digital devices and enjoy quality time with your friends and...",
-      "period": "2026-12-16 to 2026-12-16",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "time": "3:00pm – 5:00pm",
-      "venue": "Bedok Library - Programme Room (Level 3)",
-      "adult": "Check official information",
-      "category": "Event / Programme",
-      "link": "https://nlb.libcal.com/event/5983033",
-      "tags": [
-        "upcoming"
-      ],
-      "source_key": "nlb_calendar",
-      "source": "NLB GoLibrary — All Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "date_added": "2026-12-12"
-    },
-    {
       "title": "Vanya (Encore Screening)",
       "category": "Event",
       "overview": "★★★★★ “Andrew Scott’s one-man Chekhov is the performance of the year” – iNews",
@@ -3705,32 +3814,6 @@
         "upcoming"
       ],
       "date_added": "2026-11-26"
-    },
-    {
-      "title": "YANG CLUB PRESENTS: BTS PRE-CONCERT PARTY",
-      "overview": "Wednesday, (16/12) ft. BELLE, JVEN, KASHO & POW",
-      "period": "2026-12-16 to 2026-12-17",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-17",
-      "time": "10:30pm – 3:00am",
-      "venue": "YANG Club Singapore",
-      "adult": "Free",
-      "category": "Event / Programme",
-      "link": "https://allevents.in/singapore/yang-club-presents-bts-pre-concert-party/100002006228920708",
-      "tags": [
-        "free",
-        "upcoming"
-      ],
-      "source_key": "allevents",
-      "source": "AllEvents Singapore — Free Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "date_added": "2026-12-15"
     },
     {
       "title": "YANG CLUB PRESENTS: HOUSE OF MILLENNIALS ✨ This Friday, (18/12)",
@@ -3862,7 +3945,7 @@
   "source_report": {
     "sccc": {
       "status": "fresh",
-      "count": 15
+      "count": 14
     },
     "gardens": {
       "status": "fresh",
@@ -3895,13 +3978,12 @@
       "count": 12
     },
     "catch_sg": {
-      "status": "fallback",
-      "count": 0,
-      "error": "https://www.catch.sg/Event?EventCategory=Free%20Events: zero usable events after browser read; preserving previous source records"
+      "status": "fresh",
+      "count": 1
     },
     "allevents": {
       "status": "fresh",
-      "count": 13
+      "count": 16
     },
     "nlb_calendar": {
       "status": "fresh",
@@ -3918,8 +4000,8 @@
       "name": "Singapore Chinese Cultural Centre",
       "url": "https://singaporeccc.org.sg/events/",
       "status": "ok",
-      "count": 15,
-      "last_success": "2026-12-15T22:59:22+08:00",
+      "count": 14,
+      "last_success": "2026-12-16T17:12:46+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -3929,7 +4011,7 @@
       "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html",
       "status": "ok",
       "count": 9,
-      "last_success": "2026-12-15T22:59:22+08:00",
+      "last_success": "2026-12-16T17:12:46+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -3939,7 +4021,7 @@
       "url": "https://www.esplanade.com/whats-on",
       "status": "ok",
       "count": 40,
-      "last_success": "2026-12-15T22:59:22+08:00",
+      "last_success": "2026-12-16T17:12:46+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -3949,7 +4031,7 @@
       "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/exhibition/exhibitions",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-15T22:59:22+08:00",
+      "last_success": "2026-12-16T17:12:46+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -3969,7 +4051,7 @@
       "url": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-15T22:59:22+08:00",
+      "last_success": "2026-12-16T17:12:46+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -3979,7 +4061,7 @@
       "url": "https://exhibitions.nlb.gov.sg/current-exhibitions/",
       "status": "ok",
       "count": 5,
-      "last_success": "2026-12-15T22:59:22+08:00",
+      "last_success": "2026-12-16T17:12:46+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -3989,7 +4071,7 @@
       "url": "https://www.visitsingapore.com/things-to-do/top-things-to-do/",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-15T22:59:22+08:00",
+      "last_success": "2026-12-16T17:12:46+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -3997,19 +4079,19 @@
       "id": "catch_sg",
       "name": "Catch.sg — Free Events",
       "url": "https://www.catch.sg/Event?EventCategory=Free%20Events",
-      "status": "fallback",
-      "count": 0,
-      "last_success": "2026-12-12T18:32:57+08:00",
-      "error": "https://www.catch.sg/Event?EventCategory=Free%20Events: zero usable events after browser read; preserving previous source records",
-      "needs_reader_review": true
+      "status": "ok",
+      "count": 1,
+      "last_success": "2026-12-16T17:12:46+08:00",
+      "error": "",
+      "needs_reader_review": false
     },
     {
       "id": "allevents",
       "name": "AllEvents Singapore — Free Events",
       "url": "https://allevents.in/singapore/free-events",
       "status": "ok",
-      "count": 13,
-      "last_success": "2026-12-15T22:59:22+08:00",
+      "count": 16,
+      "last_success": "2026-12-16T17:12:46+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -4019,7 +4101,7 @@
       "url": "https://nlb.libcal.com/calendar/public",
       "status": "ok",
       "count": 47,
-      "last_success": "2026-12-15T22:59:22+08:00",
+      "last_success": "2026-12-16T17:12:46+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -4029,7 +4111,7 @@
       "url": "https://www.nparks.gov.sg/visit/events",
       "status": "ok",
       "count": 9,
-      "last_success": "2026-12-15T22:59:22+08:00",
+      "last_success": "2026-12-16T17:12:46+08:00",
       "error": "",
       "needs_reader_review": false
     }
