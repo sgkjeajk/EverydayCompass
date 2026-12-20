@@ -108,6 +108,27 @@
   ],
   "world": [
     {
+      "title": "Jordan hangs nine over terrorism offences, including deadly church attack",
+      "url": "https://www.channelnewsasia.com/world/jordan-hangs-nine-terrorism-offences-deadly-church-attack-6727736",
+      "summary": "Those executed included three convicted over an October church attack that killed 10, and others linked to attacks on police, soldiers and security personnel.",
+      "source": "CNA",
+      "published": "Sun, 20 Dec 2026 12:19:49 +0800"
+    },
+    {
+      "title": "Cyberattack hits online services at Australia’s Home Affairs Department",
+      "url": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676",
+      "summary": "The national security department took some online forms and portals offline as a precaution while investigations continue.",
+      "source": "CNA",
+      "published": "Sun, 20 Dec 2026 11:06:20 +0800"
+    },
+    {
+      "title": "Twenty-nine police officers wounded as protests against new Israeli government turn violent",
+      "url": "https://www.channelnewsasia.com/world/twenty-nine-police-officers-wounded-protests-against-new-israeli-government-turn-violent-6727641",
+      "summary": "Police arrested more than 20 rioters, while protesters blocked highways and rail lines, threw rocks, fired pyrotechnics, set fires and burned tyres.",
+      "source": "CNA",
+      "published": "Sun, 20 Dec 2026 10:11:00 +0800"
+    },
+    {
       "title": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking",
       "url": "https://www.channelnewsasia.com/commentary/singapore-us-tariffs-trade-savings-cpf-lazy-thinking-6727296",
       "summary": "To strengthen its economy against imagined enemies, the US is shifting goalposts and jumping at shadows, says economics professor Danny Quah from the Lee Kuan Yew School of Public Policy.",
@@ -126,14 +147,14 @@
       "url": "https://www.channelnewsasia.com/world/melania-trump-demand-apology-lawmaker-epstein-6727511",
       "summary": "",
       "source": "CNA",
-      "published": "Sun, 20 Dec 2026 05:35:36 +0800"
+      "published": "Sun, 20 Dec 2026 05:35:00 +0800"
     },
     {
-      "title": "US believes Russia was behind Serbia explosives factory blast: NY Times",
+      "title": "US believes Russia was behind Serbia explosives factory blast: New York Times",
       "url": "https://www.channelnewsasia.com/world/us-believes-russia-responsible-serbia-factory-blast-6727501",
       "summary": "The explosion killed 16 people and injured more than 1,800, while Serbia is seeking international expert help and says no scenario is excluded.",
       "source": "CNA",
-      "published": "Sun, 20 Dec 2026 05:05:15 +0800"
+      "published": "Sun, 20 Dec 2026 05:05:00 +0800"
     },
     {
       "title": "Netanyahu tells protesters to fight new Israeli govt 'everywhere'",
@@ -147,14 +168,14 @@
       "url": "https://www.channelnewsasia.com/world/yemen-houthi-threaten-saudi-port-ras-isa-6727426",
       "summary": "",
       "source": "CNA",
-      "published": "Sun, 20 Dec 2026 03:43:26 +0800"
+      "published": "Sun, 20 Dec 2026 03:43:00 +0800"
     },
     {
       "title": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
       "url": "https://www.channelnewsasia.com/world/cuba-leader-vows-hell-earth-trump-comment-6727406",
       "summary": "Diaz-Canel's comments came a day after US President Donald Trump predicted that \"something very dramatic and positive\" will happen in Cuba in the next two years.",
       "source": "CNA",
-      "published": "Sun, 20 Dec 2026 03:27:13 +0800"
+      "published": "Sun, 20 Dec 2026 03:27:00 +0800"
     },
     {
       "title": "Nepal FM demands 'full accountability' for peacekeepers' killing",
@@ -190,29 +211,8 @@
       "summary": "The complaints included allegations of \"serious misconduct involving inappropriate staff-student relationships\" and \"breaches\" of the college's conduct, said the university and Pembroke College.",
       "source": "CNA",
       "published": "Sun, 20 Dec 2026 00:23:00 +0800"
-    },
-    {
-      "title": "Death toll in Lampedusa shipwreck rises to 19",
-      "url": "https://www.channelnewsasia.com/world/italy-lampedusa-shipwreck-migrants-death-toll-19-6727236",
-      "summary": "",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 22:59:00 +0800"
-    },
-    {
-      "title": "Spain's rail operator hit by cyberattack",
-      "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191",
-      "summary": "Renfe said that online intruders gained access to personal data such as email addresses and telephone numbers, as well as passwords for its loyalty programme.",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 22:21:00 +0800"
-    },
-    {
-      "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-      "url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
-      "summary": "Israeli PM Gadi Eisenkot says forces will remain deployed for \"a very long time\" as strikes kill at least six Palestinians.",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 20:16:00 +0800"
     }
   ],
-  "generated_at": "2026-12-20T07:11:51+08:00",
+  "generated_at": "2026-12-20T13:41:44+08:00",
   "test_mode": false
 }
