@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:25:00+08:00",
+  "updated_at": "2026-12-25T08:17:38+08:00",
   "events": [
     {
       "title": "\"A-Z: The State of Youth\" Roving Exhibition | Our Living Library Collective",
@@ -26,33 +26,6 @@
       "status": "Ending Soon",
       "statusClass": "ending",
       "date_added": "2026-12-08"
-    },
-    {
-      "title": "A Christmas MeetMarket with Nishilia at HOST",
-      "overview": "Christmas Eve for Christmas orphans. Swap something you love with a stranger, play trivia and meet your people for the long weekend.",
-      "period": "2026-12-24 to 2026-12-25",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-25",
-      "time": "8:00pm – 1:00am",
-      "venue": "HOST",
-      "adult": "Free",
-      "category": "Event / Programme",
-      "link": "https://allevents.in/singapore/a-christmas-meetmarket-with-nishilia-at-host/100002007701721896",
-      "tags": [
-        "ending",
-        "free",
-        "ongoing"
-      ],
-      "source_key": "allevents",
-      "source": "AllEvents Singapore — Free Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Ending Soon",
-      "statusClass": "ending",
-      "date_added": "2026-12-24"
     },
     {
       "title": "A Spellbinding Christmas at Wisma Atria",
@@ -174,16 +147,16 @@
       "date_added": null
     },
     {
-      "title": "Christmas Eve Concert @ Esplanade & Meet Friends",
-      "overview": "Don't Have Christmas Eve Plans? Don't Spend It Alone! Come Meet New Friends, Enjoy Christmas Music & Celebrate Together!",
-      "period": "2026-12-24 to 2026-12-24",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
+      "title": "Christmas Day Concert @ Esplanade & Meet Friends",
+      "overview": "CHRISTMAS DAY – DON'T SPEND IT ALONE! Meet New Friends • Enjoy FREE Live Music • Celebrate Christmas Together!",
+      "period": "2026-12-25 to 2026-12-25",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-25",
       "time": "6:30pm – 9:30pm",
       "venue": "Esplanade - Theatres on the Bay, Singapore",
       "adult": "Free",
       "category": "Event / Programme",
-      "link": "https://allevents.in/singapore/christmas-eve-concert-esplanade-and-meet-friends/100002006000108324",
+      "link": "https://allevents.in/singapore/christmas-day-concert-esplanade-and-meet-friends/100002006000165495",
       "tags": [
         "ending",
         "free",
@@ -198,7 +171,7 @@
       "child": "Check official information",
       "status": "Ending Soon",
       "statusClass": "ending",
-      "date_added": "2026-12-11"
+      "date_added": "2026-12-08"
     },
     {
       "title": "Christmas on A Great Street",
@@ -562,6 +535,33 @@
       "date_added": null
     },
     {
+      "title": "Eriana Conda's Christmas Handbag Party with Dahlia Rose at HOST",
+      "overview": "Handbag house, two Santas in thigh-high boots and free flow from 8 to 10pm. Free RSVP at HOST, 55A Neil Road.",
+      "period": "2026-12-25 to 2026-12-26",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-26",
+      "time": "8:00pm – 2:00am",
+      "venue": "HOST",
+      "adult": "Free",
+      "category": "Event / Programme",
+      "link": "https://allevents.in/singapore/eriana-condas-christmas-handbag-party-with-dahlia-rose-at-host/100002007446824491",
+      "tags": [
+        "ending",
+        "free",
+        "ongoing"
+      ],
+      "source_key": "allevents",
+      "source": "AllEvents Singapore — Free Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "date_added": "2026-12-23"
+    },
+    {
       "title": "Festive ASEAN Photography Competition:…",
       "category": "Event / Exhibition",
       "overview": "Nov 02, 2026 - Mar 01, 2027 Festive ASEAN Photography Competition:… FESTIVE ASEAN IS NOW OPEN FOR ENTRIES! Every festival tells a story. What does yours… Other Free",
@@ -583,33 +583,6 @@
         "ongoing"
       ],
       "date_added": "2026-11-03"
-    },
-    {
-      "title": "Fort Canning Centre: A Century in Crossword Clues",
-      "overview": "EXHIBITIONS | ONE-OFF Free Fort Canning Centre: A Century in Crossword Clues Sat, 05 Dec 2026 - Sun, 03 Jan 2027 10:00AM - 06:00PM Atrium and Studio@L3, Fort Canning Centre",
-      "period": "2026-12-05 to 2027-01-03",
-      "start_date": "2026-12-05",
-      "end_date": "2027-01-03",
-      "time": "Check official information",
-      "venue": "NParks — Free Events",
-      "category": "Parks Event",
-      "adult": "Free",
-      "tags": [
-        "ending",
-        "free",
-        "ongoing"
-      ],
-      "link": "https://www.nparks.gov.sg/visit/events/event-detail/FCC/4315_Fort-Canning-Centre-A-Century-in-Crossword-Clue",
-      "source_key": "nparks",
-      "source": "NParks — Free Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Ending Soon",
-      "statusClass": "ending",
-      "date_added": "2026-12-15"
     },
     {
       "title": "Fort Canning Centre: A Century of Transformation",
@@ -686,6 +659,32 @@
         "ongoing"
       ],
       "date_added": "2026-11-09"
+    },
+    {
+      "title": "Green Oasis (Level 17 to 20) and 1-Arden Sky Garden (Level 51)",
+      "overview": "Escape the bustling city and explore elevated gardens, lush landscapes and stunning skyline views in the heart of Singapore.",
+      "period": "2026-12-21 to 2027-01-10",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-10",
+      "time": "8:30am – 2:30pm",
+      "venue": "1-Arden",
+      "adult": "Free",
+      "category": "Event / Programme",
+      "link": "https://allevents.in/singapore/green-oasis-level-17-to-20-and-1-arden-sky-garden-level-51/100002005783453303",
+      "tags": [
+        "free",
+        "ongoing"
+      ],
+      "source_key": "allevents",
+      "source": "AllEvents Singapore — Free Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ongoing",
+      "statusClass": "",
+      "date_added": "2026-12-25"
     },
     {
       "title": "Guided Exhibition Tours: June - December 2026",
@@ -831,6 +830,32 @@
         "ongoing"
       ],
       "date_added": "2026-11-26"
+    },
+    {
+      "title": "Jan 2027 GDO - Botanical sketching",
+      "overview": "GUIDED TOURS | ONE-OFF Free Jan 2027 GDO - Botanical sketching Fri, 16 Jan 2026 - Sat, 16 Jan 2027 10:00AM - 11:30AM HortPark, meeting point is at Visitors Services Centre",
+      "period": "2026-01-16 to 2027-01-16",
+      "start_date": "2026-01-16",
+      "end_date": "2027-01-16",
+      "time": "Check official information",
+      "venue": "NParks — Free Events",
+      "category": "Parks Event",
+      "adult": "Free",
+      "tags": [
+        "free",
+        "ongoing"
+      ],
+      "link": "https://www.nparks.gov.sg/visit/events/event-detail/GDO27_01/4339_Jan-2027-GDO-Botanical-sketching",
+      "source_key": "nparks",
+      "source": "NParks — Free Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ongoing",
+      "statusClass": "",
+      "date_added": "2026-12-25"
     },
     {
       "title": "Katong Pedestrian Mall Open Design Competition",
@@ -1148,29 +1173,6 @@
       "date_added": "2026-10-25"
     },
     {
-      "title": "Programmes at Mercedes-Benz Studio Singapore",
-      "period": "Ongoing",
-      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/programmes-at-mercedes-benz-studio-singapore.html",
-      "overview": "Take part in a range of workshops or enjoy a Studio-exclusive menu and tasting experience by new resident culinary partner LOULOUCA while enjoying the views of the Gardens.",
-      "time": "Wed - Fri: 4.00pm - 10.00pm Sat & Sun: 8.00am - 10.00pm",
-      "venue": "SG50 Lattice",
-      "category": "Event / Exhibition",
-      "source_key": "gardens",
-      "source": "Gardens by the Bay",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Ongoing",
-      "statusClass": "",
-      "tags": [
-        "ongoing"
-      ],
-      "date_added": "2026-12-22"
-    },
-    {
       "title": "Punggol Stories",
       "period": "Permanent",
       "overview": "Imagine Punggol when it was home to many kampongs, pig farms and a thriving seafood scene at Punggol Stories . Discover the rich tapestry of Punggol's history from the National Library Board's collections.",
@@ -1192,33 +1194,6 @@
         "ongoing"
       ],
       "date_added": null
-    },
-    {
-      "title": "Redemption Hill Church 4.30pm Christmas Eve Service - Carols By Candlelight",
-      "overview": "Join us for our special Christmas Eve, Carols by Candlelight service! No ticket is needed for entry. https://www.rhc.org.sg/",
-      "period": "2026-12-24 to 2026-12-24",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "time": "4:30pm – 5:45pm",
-      "venue": "Swissôtel The Stamford Singapore",
-      "adult": "Free",
-      "category": "Event / Programme",
-      "link": "https://allevents.in/singapore/redemption-hill-church-430pm-christmas-eve-service-carols-by-candlelight/100002005111434276",
-      "tags": [
-        "ending",
-        "free",
-        "ongoing"
-      ],
-      "source_key": "allevents",
-      "source": "AllEvents Singapore — Free Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Ending Soon",
-      "statusClass": "ending",
-      "date_added": "2026-12-03"
     },
     {
       "title": "River of Luck!",
@@ -1487,32 +1462,6 @@
       "date_added": "2026-12-06"
     },
     {
-      "title": "Storytime at Harbourfront Library",
-      "overview": "Programme Schedule Update Starting January 2027, Storytime at Harbourfront Library will take place on the 1st and 3rd Sundays of the month, from 11.30am to 12pm. About the...",
-      "period": "2026-12-24 to 2026-12-24",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "time": "4:00pm – 4:30pm",
-      "venue": "Harbourfront Library - Stories Come Alive Room (Level 3)",
-      "adult": "Check official information",
-      "category": "Event / Programme",
-      "link": "https://nlb.libcal.com/event/5979733",
-      "tags": [
-        "ending",
-        "ongoing"
-      ],
-      "source_key": "nlb_calendar",
-      "source": "NLB GoLibrary — All Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Ending Soon",
-      "statusClass": "ending",
-      "date_added": "2026-12-23"
-    },
-    {
       "title": "TGIF Music Station 2026",
       "category": "Event / Exhibition",
       "overview": "May 22, 2026 - Mar 19, 2027 Singapore Chinese Cultural Centre Concourse, Level 1 TGIF Music Station 2026 Featuring Singapore’s favourite performing artists and rising stars, join us for good local music performances… Concert Free",
@@ -1607,29 +1556,6 @@
         "ongoing"
       ],
       "date_added": null
-    },
-    {
-      "title": "The Story of Studio Ghibli",
-      "period": "18 Dec 2026 - 4 Jul 2027",
-      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/the-story-of-studio-ghibli.html",
-      "overview": "Wander into the worlds of Studio Ghibli at West Lawn, where 12 immersive scenes bring beloved film moments to life across nearly 3,500 square metres during a 60 to 75-minute journey, from My Neighbor Totoro’s bus stop to an eight-metre-tall bathhouse.",
-      "time": "11.00am to 7.00pm",
-      "venue": "West Lawn (beside Active Garden)",
-      "category": "Event / Exhibition",
-      "source_key": "gardens",
-      "source": "Gardens by the Bay",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Ongoing",
-      "statusClass": "",
-      "tags": [
-        "ongoing"
-      ],
-      "date_added": "2026-12-06"
     },
     {
       "title": "Todd’s Fable-lous Bag (Preschool…",
@@ -1731,33 +1657,6 @@
       "date_added": "2026-11-26"
     },
     {
-      "title": "YANG CLUB PRESENTS: NAUGHTY OR NICE [SINGLES’ PARTY EDITION]",
-      "overview": "this Christmas Eve, Thursday, (24/12) ft. DJ1, DJ2, DJ3 & DJ4",
-      "period": "2026-12-24 to 2026-12-25",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-25",
-      "time": "10:30pm – 4:00am",
-      "venue": "YANG Club Singapore",
-      "adult": "Free",
-      "category": "Event / Programme",
-      "link": "https://allevents.in/singapore/yang-club-presents-naughty-or-nice-singles-party-edition/100002007203052362",
-      "tags": [
-        "ending",
-        "free",
-        "ongoing"
-      ],
-      "source_key": "allevents",
-      "source": "AllEvents Singapore — Free Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Ending Soon",
-      "statusClass": "ending",
-      "date_added": "2026-12-23"
-    },
-    {
       "title": "Yuja Wang Piano Recital",
       "category": "Event",
       "overview": "“...the undisputed reigning rock star of classical music”. — Chicago Classical Review",
@@ -1853,32 +1752,6 @@
       "status": "Upcoming",
       "statusClass": "upcoming",
       "date_added": "2026-12-23"
-    },
-    {
-      "title": "A Mindful Start to 2027 with Ajahn Vajiro: A Day of Stillness and Wisdom",
-      "overview": "Finding Peace in a World That Won’t Stand Still. A one-day meditation retreat to begin 2027 with wisdom, kindness and inner steadiness.",
-      "period": "2027-01-02 to 2027-01-02",
-      "start_date": "2027-01-02",
-      "end_date": "2027-01-02",
-      "time": "9:00am – 5:00pm",
-      "venue": "The Singapore Buddhist Lodge",
-      "adult": "Free",
-      "category": "Event / Programme",
-      "link": "https://allevents.in/singapore/a-mindful-start-to-2027-with-ajahn-vajiro-a-day-of-stillness-and-wisdom/100002007443178586",
-      "tags": [
-        "free",
-        "upcoming"
-      ],
-      "source_key": "allevents",
-      "source": "AllEvents Singapore — Free Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "date_added": "2026-12-24"
     },
     {
       "title": "ActiveSG Year-End Fiesta (Ticketed)",
@@ -2129,32 +2002,6 @@
       "date_added": "2026-12-24"
     },
     {
-      "title": "Christmas Day Concert @ Esplanade & Meet Friends",
-      "overview": "CHRISTMAS DAY – DON'T SPEND IT ALONE! Meet New Friends • Enjoy FREE Live Music • Celebrate Christmas Together!",
-      "period": "2026-12-25 to 2026-12-25",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "time": "6:30pm – 9:30pm",
-      "venue": "Esplanade - Theatres on the Bay, Singapore",
-      "adult": "Free",
-      "category": "Event / Programme",
-      "link": "https://allevents.in/singapore/christmas-day-concert-esplanade-and-meet-friends/100002006000165495",
-      "tags": [
-        "free",
-        "upcoming"
-      ],
-      "source_key": "allevents",
-      "source": "AllEvents Singapore — Free Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "date_added": "2026-12-08"
-    },
-    {
       "title": "Coffee Tasting by Bakery Brera × Jaxinn Coffee [At National Gallery SG]",
       "overview": "Enjoy a hosted coffee tasting session of 6 delightful coffee from around the world, including Bakery Brera's new blends!",
       "period": "2026-12-26 to 2026-12-26",
@@ -2229,30 +2076,27 @@
       "date_added": "2026-12-14"
     },
     {
-      "title": "Eriana Conda's Christmas Handbag Party with Dahlia Rose at HOST",
-      "overview": "Handbag house, two Santas in thigh-high boots and free flow from 8 to 10pm. Free RSVP at HOST, 55A Neil Road.",
-      "period": "2026-12-25 to 2026-12-26",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-26",
-      "time": "8:00pm – 2:00am",
-      "venue": "HOST",
-      "adult": "Free",
-      "category": "Event / Programme",
-      "link": "https://allevents.in/singapore/eriana-condas-christmas-handbag-party-with-dahlia-rose-at-host/100002007446824491",
-      "tags": [
-        "free",
-        "upcoming"
-      ],
-      "source_key": "allevents",
-      "source": "AllEvents Singapore — Free Events",
+      "title": "Drum Mastery Class",
+      "category": "Event / Exhibition",
+      "overview": "Mar 01, 2027 - Mar 07, 2027 Singapore Chinese Cultural Centre, #11-03A Drum Feng Studio Drum Mastery Class Join our Drum Mastery Class, open to ages 15 and above, where beginners and experienced… Workshop and Talk",
+      "period": "Mar 01, 2027 - Mar 07, 2027",
+      "time": "Check official information",
+      "venue": "Singapore Chinese Cultural Centre",
+      "link": "https://singaporeccc.org.sg/events/drum-mastery-class-4/",
+      "source_key": "sccc",
+      "source": "Singapore Chinese Cultural Centre",
       "why": "See the official organiser page for the latest visitor information.",
       "mrt": "Check directions",
       "duration": "Flexible",
+      "adult": "Check official information",
       "senior": "Check official information",
       "child": "Check official information",
       "status": "Upcoming",
       "statusClass": "upcoming",
-      "date_added": "2026-12-23"
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-25"
     },
     {
       "title": "Fantastical Tales | Ang Mo Kio Library",
@@ -2428,6 +2272,75 @@
       "date_added": "2026-12-14"
     },
     {
+      "title": "Get Crafty! – Framed Fabric Wind Chime by When Stars Align",
+      "period": "9 Jan - 10 Jan 2027",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-framed-fabric-wind-chime-by-when-stars-align.html",
+      "overview": "Assemble a layered wooden wind chime from scratch! Piece together wooden cutouts over patterned fabric, add subtle bead details, and tie on a bell and tassel to create a ready-to-hang decoration.",
+      "time": "10.00am - 6.00pm",
+      "venue": "Australian Garden, Flower Dome",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-25"
+    },
+    {
+      "title": "Get Crafty! – Lucky Knot of Spring by Tippsyfingers",
+      "period": "23 Jan - 24 Jan 2027",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-lucky-knot-of-spring-by-tippsyfingers.html",
+      "overview": "Weave good fortune, happiness and prosperity into the Lunar New Year! Learn to create a traditional lucky knot and make it your own with colourful decorations and a festive charm.",
+      "time": "10.00am - 6.00pm",
+      "venue": "Australian Garden, Flower Dome",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-25"
+    },
+    {
+      "title": "Get Crafty! – Plum Blossom Ink Painting by Pixel Artbox Studio",
+      "period": "16 Jan - 17 Jan 2027",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-plum-blossom-ink-painting-by-pixel-artbox-studio.html",
+      "overview": "Explore traditional Chinese ink painting and discover the cultural significance of plum blossoms. Experiment with ink and pigments to create delicate branches and layered petals in your own ink painting.",
+      "time": "11.00am - 5.00pm",
+      "venue": "Australian Garden, Flower Dome",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-25"
+    },
+    {
       "title": "Get Crafty! – Poinsettia Metal Embossing by When Stars Align",
       "period": "26 Dec - 27 Dec 2027",
       "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-poinsettia-metal-embossing-by-when-stars-align.html",
@@ -2449,6 +2362,52 @@
         "upcoming"
       ],
       "date_added": "2026-11-27"
+    },
+    {
+      "title": "Get Crafty! – Snow Globe by Esty Art",
+      "period": "3 Jan 2027",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-snow-globe-by-esty-art.html",
+      "overview": "Bring the magic of the Christmas Train Show home! Create your own miniature winter wonderland in a glowing acrylic globe, featuring a miniature train, snowy trees and warm LED lights.",
+      "time": "11.00am - 5.00pm",
+      "venue": "Australian Garden, Flower Dome",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-25"
+    },
+    {
+      "title": "Get Crafty! – Window of Spring Coaster by Happy Hands Can",
+      "period": "30 Jan - 31 Jan 2027",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-window-of-spring-coaster-by-happy-hands-can.html",
+      "overview": "Take a shot at creating a traditional Chinese drama scene by arranging dried flowers around a decorative acrylic window artwork. Seal everything in with a clear acrylic layer so it can be used as a coaster or displayed as a framed piece.",
+      "time": "10.00am - 5.00pm",
+      "venue": "Australian Garden, Flower Dome",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-25"
     },
     {
       "title": "Gracious Journeys: Little Voices, Thoughtful Actions",
@@ -2647,7 +2606,7 @@
     },
     {
       "title": "Line Dance",
-      "overview": "Led by our library volunteers as part of the “By the community, for the community”, our Line Dancing sessions offer a fun, low to moderate intensity workout that keeps both your...",
+      "overview": "[Updated on 24 December 2026: This programme has been cancelled.] Led by our library volunteers as part of the “By the community, for the community”, our Line Dancing sessions off...",
       "period": "2026-12-29 to 2026-12-29",
       "start_date": "2026-12-29",
       "end_date": "2026-12-29",
@@ -2894,6 +2853,32 @@
       "date_added": "2026-12-10"
     },
     {
+      "title": "Nature & Sustainability Tour: A Sensory Stroll-Hidden in Plain Sight [Jan]",
+      "overview": "Join us for free guided walks to learn about climate change, biodiversity and sustainable features in the Gardens!",
+      "period": "2027-01-09 to 2027-01-31",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-31",
+      "time": "10:30am – 11:30am",
+      "venue": "Gardens by the Bay, Friends of Gardens Centre",
+      "adult": "Free",
+      "category": "Event / Programme",
+      "link": "https://allevents.in/singapore/nature-and-sustainability-tour-a-sensory-stroll-hidden-in-plain-sight-jan/100002006365428005",
+      "tags": [
+        "free",
+        "upcoming"
+      ],
+      "source_key": "allevents",
+      "source": "AllEvents Singapore — Free Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "date_added": "2026-12-25"
+    },
+    {
       "title": "Nature & Sustainability Tour: The Secret Life of Pollinators [Jan'27]",
       "overview": "Join us for free guided walks to learn about climate change, biodiversity and sustainable features in the Gardens!",
       "period": "2027-01-09 to 2027-01-31",
@@ -2946,6 +2931,32 @@
       "date_added": "2026-12-23"
     },
     {
+      "title": "Nature & Sustainability Tour: Urban Biodiversity Walk [Jan'27]",
+      "overview": "Join us for free guided walks to learn about climate change, biodiversity and sustainable features in the Gardens!",
+      "period": "2027-01-30 to 2027-01-30",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "time": "8:00am – 9:30am",
+      "venue": "Gardens by the Bay Sustainability Gallery, right outside Gardens by the Bay MRT (TE22) Exit 1",
+      "adult": "Free",
+      "category": "Event / Programme",
+      "link": "https://allevents.in/singapore/nature-and-sustainability-tour-urban-biodiversity-walk-jan27/100002006359450125",
+      "tags": [
+        "free",
+        "upcoming"
+      ],
+      "source_key": "allevents",
+      "source": "AllEvents Singapore — Free Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "date_added": "2026-12-25"
+    },
+    {
       "title": "Nature and Sustainability Tour: Carbon and Climate [Jan'27]",
       "overview": "Join us for free guided walks to learn about climate change, biodiversity and sustainable features in the Gardens!",
       "period": "2027-01-09 to 2027-01-31",
@@ -2995,32 +3006,6 @@
         "upcoming"
       ],
       "date_added": "2026-12-16"
-    },
-    {
-      "title": "Networking Dinner - For Biz Owner, Investor & Aspiring Entrepreneur",
-      "overview": "This is an event catered for commercially- driven individuals who would like to network and socialise.",
-      "period": "2027-01-14 to 2027-01-14",
-      "start_date": "2027-01-14",
-      "end_date": "2027-01-14",
-      "time": "7:00pm – 9:30pm",
-      "venue": "Highlander Bar @ Millenia Walk",
-      "adult": "Free",
-      "category": "Event / Programme",
-      "link": "https://allevents.in/singapore/networking-dinner-for-biz-owner-investor-and-aspiring-entrepreneur/100002007550585844",
-      "tags": [
-        "free",
-        "upcoming"
-      ],
-      "source_key": "allevents",
-      "source": "AllEvents Singapore — Free Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "date_added": "2026-12-24"
     },
     {
       "title": "Old Souls",
@@ -3168,6 +3153,29 @@
         "upcoming"
       ],
       "date_added": "2026-12-11"
+    },
+    {
+      "title": "Sensory Moments – Spring Blossoms",
+      "period": "30 Jan 2027",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/sensory-moments-spring-blossoms.html",
+      "overview": "Get to know pine, bamboo and plum blossoms, celebrated in Chinese culture as the Three Friends of Winter. Discover the unique adaptations that help each plant thrive.",
+      "time": "2.00pm – 5.00pm",
+      "venue": "South American Garden, Mediterranean Garden and Flower Field, Flower Dom",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-25"
     },
     {
       "title": "Sewing Starter Session @ Jurong Library | MakeIT",
@@ -3518,6 +3526,31 @@
       "date_added": "2026-12-20"
     },
     {
+      "title": "Storytime with Wellington Primary School at Sembawang Library",
+      "overview": "About the Event: Join us for a session of storytelling by Wellington Primary School, sharing some interesting and fun tales with children aged 4-6 years old! Registration and...",
+      "period": "2027-01-02 to 2027-01-02",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "time": "11:30am – 12:00pm",
+      "venue": "Sembawang Library - Programme Zone (Level 5)",
+      "adult": "Check official information",
+      "category": "Event / Programme",
+      "link": "https://nlb.libcal.com/event/5981546",
+      "tags": [
+        "upcoming"
+      ],
+      "source_key": "nlb_calendar",
+      "source": "NLB GoLibrary — All Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "date_added": "2026-12-25"
+    },
+    {
       "title": "Tai Chi for Healthy Longevity",
       "overview": "About the Event Discover Tai Chi: Enhance balance, build strength, and boost confidence for a healthier and more active lifestyle. Whether you're looking to stay active, enhance...",
       "period": "2026-12-29 to 2026-12-29",
@@ -3616,6 +3649,32 @@
       "status": "Upcoming",
       "statusClass": "upcoming",
       "date_added": "2026-12-21"
+    },
+    {
+      "title": "Tempo Run with Citizen Runners",
+      "overview": "Build speed and stamina with Citizen Runners! Join our paced 8km groups or take it easy with a 5km conversational pace.",
+      "period": "2026-12-29 to 2026-12-29",
+      "start_date": "2026-12-29",
+      "end_date": "2026-12-29",
+      "time": "6:45pm – 8:30pm",
+      "venue": "Suntec City",
+      "adult": "Free",
+      "category": "Event / Programme",
+      "link": "https://allevents.in/singapore/tempo-run-with-citizen-runners/100002007330844592",
+      "tags": [
+        "free",
+        "upcoming"
+      ],
+      "source_key": "allevents",
+      "source": "AllEvents Singapore — Free Events",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "date_added": "2026-12-25"
     },
     {
       "title": "The Audience (Encore Screening)",
@@ -3835,32 +3894,6 @@
       "date_added": "2026-11-26"
     },
     {
-      "title": "YANG CLUB x ASIANUP PRESENTS: GOLDEN EDM ✨ [CHRISTMAS SPECIAL]",
-      "overview": "Friday, (25/12) ft. AMÉL",
-      "period": "2026-12-25 to 2026-12-26",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-26",
-      "time": "10:30pm – 4:00am",
-      "venue": "YANG Club Singapore",
-      "adult": "Free",
-      "category": "Event / Programme",
-      "link": "https://allevents.in/singapore/yang-club-x-asianup-presents-golden-edm-christmas-special/100002007058465900",
-      "tags": [
-        "free",
-        "upcoming"
-      ],
-      "source_key": "allevents",
-      "source": "AllEvents Singapore — Free Events",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "date_added": "2026-12-18"
-    },
-    {
       "title": "亲子故事会 | Read Chinese",
       "overview": "活动简介 欢迎家长和4-9岁的小朋友一起参加亲子故事会，听老师讲述有趣的中文故事，享受愉快的亲子时光。 入场免费，无需报名，现场登记。 Registration and Attendance Registration is not required for this programme. Please walk in. Admission...",
       "period": "2026-12-27 to 2026-12-27",
@@ -3964,11 +3997,11 @@
   "source_report": {
     "sccc": {
       "status": "fresh",
-      "count": 15
+      "count": 16
     },
     "gardens": {
       "status": "fresh",
-      "count": 8
+      "count": 12
     },
     "esplanade": {
       "status": "fallback",
@@ -3982,7 +4015,7 @@
     "national_gallery": {
       "status": "fallback",
       "count": 0,
-      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: HTTPSConnectionPool(host='www.nationalgallery.sg', port=443): Read timed out. (read timeout=30); preserving previous source reco"
+      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: zero usable events; preserving previous source records"
     },
     "ura": {
       "status": "fresh",
@@ -4002,7 +4035,7 @@
     },
     "allevents": {
       "status": "fresh",
-      "count": 18
+      "count": 15
     },
     "nlb_calendar": {
       "status": "fresh",
@@ -4019,8 +4052,8 @@
       "name": "Singapore Chinese Cultural Centre",
       "url": "https://singaporeccc.org.sg/events/",
       "status": "ok",
-      "count": 15,
-      "last_success": "2026-12-24T08:22:50+08:00",
+      "count": 16,
+      "last_success": "2026-12-25T08:16:07+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -4029,8 +4062,8 @@
       "name": "Gardens by the Bay",
       "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html",
       "status": "ok",
-      "count": 8,
-      "last_success": "2026-12-24T08:22:50+08:00",
+      "count": 12,
+      "last_success": "2026-12-25T08:16:07+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -4050,7 +4083,7 @@
       "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/exhibition/exhibitions",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-24T08:22:50+08:00",
+      "last_success": "2026-12-25T08:16:07+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -4061,8 +4094,8 @@
       "status": "fallback",
       "count": 0,
       "last_success": "2026-11-15T07:55:41+08:00",
-      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: HTTPSConnectionPool(host='www.nationalgallery.sg', port=443): Read timed out. (read timeout=30); preserving previous source reco",
-      "needs_reader_review": false
+      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: zero usable events; preserving previous source records",
+      "needs_reader_review": true
     },
     {
       "id": "ura",
@@ -4070,7 +4103,7 @@
       "url": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/",
       "status": "ok",
       "count": 3,
-      "last_success": "2026-12-24T08:22:50+08:00",
+      "last_success": "2026-12-25T08:16:07+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -4080,7 +4113,7 @@
       "url": "https://exhibitions.nlb.gov.sg/current-exhibitions/",
       "status": "ok",
       "count": 5,
-      "last_success": "2026-12-24T08:22:50+08:00",
+      "last_success": "2026-12-25T08:16:07+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -4090,7 +4123,7 @@
       "url": "https://www.visitsingapore.com/things-to-do/top-things-to-do/",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-24T08:22:50+08:00",
+      "last_success": "2026-12-25T08:16:07+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -4100,7 +4133,7 @@
       "url": "https://www.catch.sg/Event?EventCategory=Free%20Events",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-24T08:22:50+08:00",
+      "last_success": "2026-12-25T08:16:07+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -4109,8 +4142,8 @@
       "name": "AllEvents Singapore — Free Events",
       "url": "https://allevents.in/singapore/free-events",
       "status": "ok",
-      "count": 18,
-      "last_success": "2026-12-24T08:22:50+08:00",
+      "count": 15,
+      "last_success": "2026-12-25T08:16:07+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -4120,7 +4153,7 @@
       "url": "https://nlb.libcal.com/calendar/public",
       "status": "ok",
       "count": 45,
-      "last_success": "2026-12-24T08:22:50+08:00",
+      "last_success": "2026-12-25T08:16:07+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -4130,7 +4163,7 @@
       "url": "https://www.nparks.gov.sg/visit/events",
       "status": "ok",
       "count": 9,
-      "last_success": "2026-12-24T08:22:50+08:00",
+      "last_success": "2026-12-25T08:16:07+08:00",
       "error": "",
       "needs_reader_review": false
     }
