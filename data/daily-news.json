@@ -1,6 +1,20 @@
 {
   "singapore": [
     {
+      "title": "Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening",
+      "url": "https://www.channelnewsasia.com/singapore/rts-link-rtso-singapore-johor-bahru-rail-service-6744626",
+      "summary": "The cross-border rail service will now move into the regulatory licensing phase before it commences passenger service.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 18:01:47 +0800"
+    },
+    {
+      "title": "Singapore mobilising all available resources to counter surge in cyberattacks: PM Wong",
+      "url": "https://www.channelnewsasia.com/singapore/pm-wong-new-year-message-resources-surge-cyberattacks-6744421",
+      "summary": "In his New Year message, Prime Minister Lawrence Wong said that Singapore has seen more cyber incidents in December than in the preceding four months combined.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 18:00:00 +0800"
+    },
+    {
       "title": "Civil engineers top list of in-demand professional jobs in Singapore in 2026",
       "url": "https://www.channelnewsasia.com/singapore/civil-engineers-sales-software-development-pmet-jobs-6744296",
       "summary": "Sales and software development roles are also among those with the most vacancies, while experts say workers need to adapt their skills as artificial intelligence reshapes jobs.",
@@ -38,9 +52,9 @@
     {
       "title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
       "url": "https://www.channelnewsasia.com/singapore/man-charged-driving-drugged-killing-pedestrian-pasir-ris-6744151",
-      "summary": "The vehicle mounted a centre divider and fatally struck a 61-year-old woman.",
+      "summary": "The vehicle mounted a centre divider and fatally struck a 55-year-old woman.",
       "source": "CNA",
-      "published": "Thu, 31 Dec 2026 12:24:09 +0800"
+      "published": "Thu, 31 Dec 2026 12:24:00 +0800"
     },
     {
       "title": "Is it rude to recline your seat on a plane? What to do when disagreements arise",
@@ -85,28 +99,56 @@
       "published": "Thu, 31 Dec 2026 09:45:06 +0800"
     },
     {
-      "title": "CNA Now: Ministerial statement on Singapore's healthcare cyber defences to be delivered, and other news as it happens",
+      "title": "CNA Now: Singapore and the world prepare to ring in 2027, and other news as it happens",
       "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-31-live-blog-new-years-eve-6743041",
       "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
       "source": "CNA",
       "published": "Thu, 31 Dec 2026 09:06:00 +0800"
-    },
-    {
-      "title": "‘Stay another day’: How suicide crisis hotline volunteers support those in need this year-end season",
-      "url": "https://www.channelnewsasia.com/singapore/sos-crisis-hotline-suicide-prevention-volunteers-6735976",
-      "summary": "The Samaritans of Singapore usually get a spike in calls and texts during the year-end period. Two volunteers who spent Christmas manning the crisis hotlines tell CNA what it is like on the other end of the phone.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 06:00:00 +0800"
-    },
-    {
-      "title": "Two SPF e-services hit by cybersecurity incident; personal information of more than 200 people accessed",
-      "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491",
-      "summary": "The affected services are the Electronic Driver Data Information and Enquiry System and the Suspicious Transaction Reporting Office's Online Notices and Reporting platform.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 23:57:00 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Trump signs US aviation safety legislation after fatal air collision",
+      "url": "https://www.channelnewsasia.com/world/us-aviation-safety-law-air-collision-6744806",
+      "summary": "Prompted by the January 2025 midair collision between an American Airlines regional jet and a US Army Black Hawk helicopter, the law will require passenger airplanes to be equipped with technology showing nearby ‌aircraft.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 20:21:40 +0800"
+    },
+    {
+      "title": "World to welcome 2027 with fireworks and hopes for peace",
+      "url": "https://www.channelnewsasia.com/world/world-welcome-2027-fireworks-peace-new-year-6744736",
+      "summary": "From fireworks over Sydney Harbour to the traditional ball drop in New York's Times Square, revellers around the world are welcoming 2027 with hopes for peace and better days ahead.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 19:39:25 +0800"
+    },
+    {
+      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "url": "https://www.channelnewsasia.com/world/iran-warns-ready-war-trump-mull-resuming-strikes-6744566",
+      "summary": "Iranian Foreign Minister Abbas Araqchi said fresh attacks would endanger the wider Middle East and undermine diplomatic efforts.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 18:52:00 +0800"
+    },
+    {
+      "title": "Trump hits refined copper imports with 15% tariff",
+      "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
+      "summary": "Global copper prices surged following US President Donald Trump's tariff announcement, raising concerns over tighter supplies and higher costs for manufacturers worldwide.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 18:28:00 +0800"
+    },
+    {
+      "title": "Outgunned and under fire, Cuba banks on popular resistance",
+      "url": "https://www.channelnewsasia.com/world/cuba-popular-resistance-military-us-attack-6744586",
+      "summary": "Created after the 1959 revolution, Cuba's armed forces were once among Latin America's most formidable.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 18:01:00 +0800"
+    },
+    {
+      "title": "New US Congress sets Trump on collision course with Democrats",
+      "url": "https://www.channelnewsasia.com/world/new-us-congress-donald-trump-collision-course-democrats-6744511",
+      "summary": "The Democrats' midterm victory delivered a 260-175 majority in the House and a 56-44 advantage in the Senate, leaving Donald Trump facing hostile majorities in both chambers for the remainder of his presidency.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 16:26:00 +0800"
+    },
     {
       "title": "Who is Alexandr Wang, the controversial 29-year-old leading Meta's AI ambitions?",
       "url": "https://www.channelnewsasia.com/world/alexandr-wang-controversial-meta-ai-chief-6744286",
@@ -169,50 +211,8 @@
       "summary": "The prisoner swaps are so far the main result from months of diplomatic efforts by Trump's administration to try to end the war.",
       "source": "CNA",
       "published": "Thu, 31 Dec 2026 05:33:00 +0800"
-    },
-    {
-      "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
-      "url": "https://www.channelnewsasia.com/world/israeli-military-says-it-struck-weapons-shipment-in-lebanon-intended-hezbollah-6743496",
-      "summary": "The strike was a rare attack on predominantly Sunni Muslim northern Lebanon, which shares a porous border with Syria to the north and east.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 04:14:50 +0800"
-    },
-    {
-      "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
-      "url": "https://www.channelnewsasia.com/world/us-new-round-russia-ukraine-peace-talks-january-6743546",
-      "summary": "",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 03:51:00 +0800"
-    },
-    {
-      "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
-      "url": "https://www.channelnewsasia.com/world/france-ai-hacks-parliament-site-6743641",
-      "summary": "Experts say new AI-assisted hacking tools have outpaced cyber defence capabilities, leaving many public institutions and companies vulnerable to intruders.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 03:23:00 +0800"
-    },
-    {
-      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
-      "url": "https://www.channelnewsasia.com/world/cuba-never-kneel-us-airstrike-6743576",
-      "summary": "At a Florida meeting with Latin American leaders on Tuesday, US Secretary of State Marco Rubio said that Washington's goal is to bring democratic elections.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 01:56:00 +0800"
-    },
-    {
-      "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
-      "url": "https://www.channelnewsasia.com/business/italy-cyberattacks-surge-banks-energy-it-firms-6743481",
-      "summary": "Banks worldwide are tightening cybersecurity after a wave of attacks disrupted financial services during the year-end holidays.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 23:37:00 +0800"
-    },
-    {
-      "title": "Russia, Ukraine swap 350 POWs each in US-brokered exchange: Moscow",
-      "url": "https://www.channelnewsasia.com/world/russia-ukraine-prisoner-swap-us-brokered-6743301",
-      "summary": "The swap comes hours before a short-term New Year truce, also brokered by the US, is set to start.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 21:57:00 +0800"
     }
   ],
-  "generated_at": "2026-12-31T15:26:30+08:00",
+  "generated_at": "2026-12-31T20:44:32+08:00",
   "test_mode": false
 }
