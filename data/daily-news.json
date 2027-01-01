@@ -1,6 +1,13 @@
 {
   "singapore": [
     {
+      "title": "Singapore Counselling Centre reports data breach involving mental health platform Mindlistic, US$50,000 ransom demand",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-counselling-centre-data-breach-mindlistic-incident-ransom-6745726",
+      "summary": "The centre said its core IT system is unaffected and the cyber incident is confined to the Mindlistic mental health platform.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 17:30:00 +0800"
+    },
+    {
       "title": "AI note-taking firm Plaud hit by cybersecurity incident; user data including recordings and transcripts accessed",
       "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676",
       "summary": "Recordings, transcriptions and AI summaries belonging to a subset of its customers were accessed by an unauthorised actor, said Plaud.",
@@ -97,16 +104,16 @@
       "summary": "As of Dec 20, about two in five of the more than 1.7 million people who claimed their SG60 ActiveSG credits had yet to use them.",
       "source": "CNA",
       "published": "Thu, 31 Dec 2026 14:03:37 +0800"
-    },
-    {
-      "title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
-      "url": "https://www.channelnewsasia.com/singapore/man-charged-driving-drugged-killing-pedestrian-pasir-ris-6744151",
-      "summary": "The vehicle mounted a centre divider and fatally struck a 55-year-old woman.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 12:24:00 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Iran denies sending weapons to Cuba following US claim",
+      "url": "https://www.channelnewsasia.com/world/iran-us-cuba-attack-weapons-6745821",
+      "summary": "\"They have claimed that the Cubans received drones and what they call offensive weapons from Iran. This is absolutely a lie,\" said Iran foreign ministry spokesman Esmaeil Baqaei.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 20:15:00 +0800"
+    },
     {
       "title": "'Don't forget': Survivors, bereaved mark Swiss bar fire a year on",
       "url": "https://www.channelnewsasia.com/world/switzerland-bar-fire-memorial-survivors-6745596",
@@ -204,15 +211,8 @@
       "summary": "The Democrats' midterm victory delivered a 260-175 majority in the House and a 56-44 advantage in the Senate, leaving Donald Trump facing hostile majorities in both chambers for the remainder of his presidency.",
       "source": "CNA",
       "published": "Thu, 31 Dec 2026 16:26:00 +0800"
-    },
-    {
-      "title": "Who is Alexandr Wang, the controversial 29-year-old leading Meta's AI ambitions?",
-      "url": "https://www.channelnewsasia.com/world/alexandr-wang-controversial-meta-ai-chief-6744286",
-      "summary": "Meta's AI chief Alexandr Wang has apologised for calling humans \"stupid\" and using a derogatory slur. Here's a look at the university dropout who is now leading Meta's push to develop superintelligent AI.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 15:07:00 +0800"
     }
   ],
-  "generated_at": "2027-01-01T15:41:22+08:00",
+  "generated_at": "2027-01-01T20:32:22+08:00",
   "test_mode": false
 }
