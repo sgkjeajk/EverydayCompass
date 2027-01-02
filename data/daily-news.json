@@ -1,9 +1,23 @@
 {
   "singapore": [
     {
-      "title": "Singapore urges citizens in UAE to remain vigilant after conflict in Middle East reignites",
-      "url": "https://www.channelnewsasia.com/singapore/middle-east-conflict-singaporeans-uae-6746596",
-      "summary": "The US and Israel struck targets in Iran on Friday, reigniting military hostilities.",
+      "title": "No train service between Orchard and Gardens by the Bay stations on Thomson-East Coast Line",
+      "url": "https://www.channelnewsasia.com/singapore/tel-thomson-east-coast-line-service-disruption-6746831",
+      "summary": "Commuters are advised to use alternative MRT lines or free bus services at affected stations.",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 21:56:32 +0800"
+    },
+    {
+      "title": "Behind the scenes in Singapore’s deepest and longest MRT tunnel on the Cross Island Line",
+      "url": "https://www.channelnewsasia.com/singapore/cross-island-line-deepest-longest-tunnel-environment-nature-reserve-6744711",
+      "summary": "Tunnelling beneath the Central Catchment Nature Reserve involves complex engineering works alongside safeguards to protect surrounding wildlife and forest corridors.",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 17:02:10 +0800"
+    },
+    {
+      "title": "Singapore advises citizens to defer all travel to Middle East, urges those in region to consider leaving",
+      "url": "https://www.channelnewsasia.com/singapore/us-iran-strikes-singaporeans-middle-east-uae-dubai-6746596",
+      "summary": "Singapore expressed deep concern over the renewed hostilities in the Middle East and the risk of a wider regional conflict, urging all parties to exercise restraint and return to negotiations.",
       "source": "CNA",
       "published": "Sat, 02 Jan 2027 15:27:00 +0800"
     },
@@ -90,29 +104,50 @@
       "summary": "This year's countdown celebrations stretched across 10 locations - Marina Bay, The Kallang, Clarke Quay and six heartland areas.",
       "source": "CNA",
       "published": "Fri, 01 Jan 2027 00:45:00 +0800"
-    },
-    {
-      "title": "Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening",
-      "url": "https://www.channelnewsasia.com/singapore/rts-link-rtso-singapore-johor-bahru-rail-service-6744626",
-      "summary": "The cross-border rail service will now move into the regulatory licensing phase before it commences passenger service.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 18:01:47 +0800"
-    },
-    {
-      "title": "Singapore mobilising all available resources to counter surge in cyberattacks: PM Wong",
-      "url": "https://www.channelnewsasia.com/singapore/pm-wong-new-year-message-resources-surge-cyberattacks-6744421",
-      "summary": "In his New Year message, Prime Minister Lawrence Wong said that Singapore has seen more cyber incidents in December than in the preceding four months combined.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 18:00:00 +0800"
     }
   ],
   "world": [
     {
-      "title": "CNA Now: US-Iran strikes - Middle East on edge as conflict escalates",
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+      "url": "https://www.channelnewsasia.com/world/us-israel-strikes-iran-leader-killed-6746776",
+      "summary": "Iran confirmed the deaths of senior figures, including the deputy head of its security council, Ali Bagheri Kani, and Saeed Jalili, a former chief nuclear negotiator.",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 20:59:00 +0800"
+    },
+    {
+      "title": "Middle East ports order vessels to leave after Iran threats",
+      "url": "https://www.channelnewsasia.com/world/us-iran-war-middle-east-ports-oil-6746771",
+      "summary": "",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 20:33:00 +0800"
+    },
+    {
+      "title": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+      "url": "https://www.channelnewsasia.com/world/us-iran-strikes-air-travel-chaos-middle-east-6746746",
+      "summary": "The fresh conflict is another blow for the global aviation industry struggling with its worst crisis since the pandemic following the start of the US-Iran war in February 2026.",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 19:41:00 +0800"
+    },
+    {
+      "title": "Oil price seen surging towards US$100 after US attacks on Iran",
+      "url": "https://www.channelnewsasia.com/world/us-attacks-iran-oil-prices-pressure-6746456",
+      "summary": "",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 19:15:00 +0800"
+    },
+    {
+      "title": "Snap Insight: An impatient Trump keeps giving Iran fewer reasons for restraint",
+      "url": "https://www.channelnewsasia.com/commentary/us-iran-mother-all-bombs-strikes-war-snap-insight-6746696",
+      "summary": "The US has launched fresh strikes and dropped the \"mother of all bombs\" on Iran. But more force has yet to prove that it is the fix, says Clemens Chay from Observer Research Foundation Middle East.",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 18:36:55 +0800"
+    },
+    {
+      "title": "CNA Now: Iran retaliates against renewed US-Israeli strikes as regional fallout widens",
       "url": "https://www.channelnewsasia.com/world/us-iran-strikes-middle-east-live-6746586",
       "summary": "Renewed US-Israeli strikes on Iran have reignited a nearly year-old war, with Tehran launching retaliatory missile and drone attacks across the Middle East.",
       "source": "CNA",
-      "published": "Sat, 02 Jan 2027 15:35:15 +0800"
+      "published": "Sat, 02 Jan 2027 15:35:00 +0800"
     },
     {
       "title": "Regional governments express concern over renewed US-Israeli strikes on Iran",
@@ -176,43 +211,8 @@
       "summary": "The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies.",
       "source": "CNA",
       "published": "Sat, 02 Jan 2027 05:37:00 +0800"
-    },
-    {
-      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-      "url": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
-      "summary": "Ten months after the war began with US and Israeli strikes on Iran, the conflict is in a grinding stalemate.",
-      "source": "CNA",
-      "published": "Sat, 02 Jan 2027 03:54:00 +0800"
-    },
-    {
-      "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
-      "url": "https://www.channelnewsasia.com/world/israeli-strikes-in-gaza-kill-20-in-highest-daily-toll-under-eisenkot-6746051",
-      "summary": "Israel's military said on Friday it had killed more than five Hamas and Islamic Jihad military members in strikes across the Gaza Strip, adding to at least 24 militants Israel says it has killed since Eisenkot took office.",
-      "source": "CNA",
-      "published": "Sat, 02 Jan 2027 02:39:29 +0800"
-    },
-    {
-      "title": "Iran denies sending weapons to Cuba following US claim",
-      "url": "https://www.channelnewsasia.com/world/iran-us-cuba-attack-weapons-6745821",
-      "summary": "\"They have claimed that the Cubans received drones and what they call offensive weapons from Iran. This is absolutely a lie,\" said Iran foreign ministry spokesman Esmaeil Baqaei.",
-      "source": "CNA",
-      "published": "Fri, 01 Jan 2027 20:15:00 +0800"
-    },
-    {
-      "title": "'Don't forget': Survivors, bereaved mark Swiss bar fire a year on",
-      "url": "https://www.channelnewsasia.com/world/switzerland-bar-fire-memorial-survivors-6745596",
-      "summary": "The blaze killed 41 people and injured 115 others, including Swiss nationals and several foreigners.",
-      "source": "CNA",
-      "published": "Fri, 01 Jan 2027 12:36:48 +0800"
-    },
-    {
-      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-      "url": "https://www.channelnewsasia.com/world/us-trump-cold-war-era-communist-control-act-outlaw-6745371",
-      "summary": "Then-US President Dwight Eisenhower signed into law the Communist Control Act, outlawing the Communist Party, in 1954.",
-      "source": "CNA",
-      "published": "Fri, 01 Jan 2027 11:13:09 +0800"
     }
   ],
-  "generated_at": "2027-01-02T15:49:49+08:00",
+  "generated_at": "2027-01-02T22:02:37+08:00",
   "test_mode": false
 }
